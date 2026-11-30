@@ -17,8 +17,8 @@ var router = [
 		"bookList": ["說文解字"],
 		"database": "說文解字",
 		"pua": false,
-		"prefix": "https://www.mebag.com/shuowen2026/index.asp?",
-		"suffix": "s_keyword=$ENC$"
+		"prefix": "https://www.mebag.com/shuowen2026/index.asp?book=",
+		"suffix": "&s_keyword=$ENC$"
 	},
 	{
 		"bookList": ["康熙字典"],
